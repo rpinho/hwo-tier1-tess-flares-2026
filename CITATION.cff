@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: "HWO Tier-1 TESS Flare-Frequency & Atmospheric-Retention Census (2026)"
+message: "If you use this code, protocol, or catalog, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/hwo-tier1-tess-flares-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  Pre-registered, bitwise-reproducible census of white-light superflares and
+  flare-driven Earth-Equivalent Insolation (EEI) XUV atmospheric erosion across
+  46 / 47 official NASA ExEP Habitable Worlds Observatory (HWO) Tier-1
+  (DI_STARS_EXEP, target_group='A') stars observed by TESS in 2-minute SPOC
+  cadence (234 unique sectors, 5,272.033 star-days = 14.43 star-years). Using
+  two independent frozen flare detectors (Model A: Savitzky-Golay +
+  red-noise-whitened FRED matched filter; Model B: rolling-median + Ricker CWT
+  + Chang+2015) calibrated pre-unblinding on 4,500 synthetic trials and real
+  positive (AU Mic) and negative (4 quiet G-dwarfs) controls, combined with
+  completeness-corrected Bayesian FFD inference (Model C) and
+  Shibayama+2013 / Watson+1981 / Luger+2015 energy-limited escape, we find
+  0 / 46 detected Tier-1 stars in HIGH or MODERATE flare-erosion risk tiers.
+  The highest detected Tier-1 star is HD 10361 at 0.298 Earth-atm/Gyr (vs AU
+  Mic at 142.472 Earth-atm/Gyr, 478x lower). Across the 32 quiet Tier-1 stars
+  (0 Model A detections), exact alpha-marginalized 95% Poisson upper limits on
+  [1e32, 1e36] erg yield a median flare-only escape UL of 0.638 Earth-atm/Gyr
+  (12/32 >= 1.0, 1/32 >= 10.0 on short-baseline HD 131977). Population FFD
+  slopes are alpha_A = 1.922 [1.779, 2.070] and alpha_B = 1.799 [1.659, 1.945].
+  Consensus (A intersect B) flaring stars (n=9) have higher chromospheric
+  activity (median log R'_HK = -4.646 vs -4.891, two-sided Mann-Whitney U
+  p = 0.0432). Directed by Ricardo Pinho; pipeline implementation, calibration,
+  statistical analysis, and independent blind CLEAN_ROOM refereeing (VERDICT:
+  ACCEPT in Round 2) were performed with AI assistance; all results are
+  reproduced from public MAST TESS SPOC data and locked by 11 automated pytest
+  tests. Not externally peer-reviewed.
+keywords:
+  - Habitable Worlds Observatory
+  - HWO
+  - TESS
+  - stellar flares
+  - superflares
+  - flare frequency distribution
+  - atmospheric escape
+  - exoplanet habitability
+  - astrobiology
+  - open science

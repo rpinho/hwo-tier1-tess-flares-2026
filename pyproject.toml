@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=58.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hwo-tier1-tess-flares-2026"
+version = "1.0.0"
+description = "Pre-registered, bitwise-reproducible TESS 2-minute SPOC white-light superflare and EEI XUV atmospheric-erosion census of NASA ExEP HWO Tier-1 target stars"
+readme = "README.md"
+license = { text = "CC-BY-4.0" }
+authors = [
+    { name = "Ricardo Pinho" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "astropy>=5.3",
+    "numpy>=1.24",
+    "requests>=2.31",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

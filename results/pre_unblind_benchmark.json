@@ -1,0 +1,88 @@
+{
+  "total_trials": 4500,
+  "null_trials": 2500,
+  "injection_trials": 2000,
+  "null_by_regime": [
+    {
+      "regime": "white_noise",
+      "n_trials": 500,
+      "fp_trials_a": 0,
+      "fp_events_a": 0,
+      "fpr_a": 0.0,
+      "fp_trials_b": 0,
+      "fp_events_b": 0,
+      "fpr_b": 0.0
+    },
+    {
+      "regime": "starspots",
+      "n_trials": 500,
+      "fp_trials_a": 0,
+      "fp_events_a": 0,
+      "fpr_a": 0.0,
+      "fp_trials_b": 0,
+      "fp_events_b": 0,
+      "fpr_b": 0.0
+    },
+    {
+      "regime": "red_noise",
+      "n_trials": 500,
+      "fp_trials_a": 0,
+      "fp_events_a": 0,
+      "fpr_a": 0.0,
+      "fp_trials_b": 0,
+      "fp_events_b": 0,
+      "fpr_b": 0.0
+    },
+    {
+      "regime": "glitches",
+      "n_trials": 500,
+      "fp_trials_a": 15,
+      "fp_events_a": 15,
+      "fpr_a": 0.03,
+      "fp_trials_b": 10,
+      "fp_events_b": 10,
+      "fpr_b": 0.02
+    },
+    {
+      "regime": "sym_bumps_and_edges",
+      "n_trials": 500,
+      "fp_trials_a": 3,
+      "fp_events_a": 3,
+      "fpr_a": 0.006,
+      "fp_trials_b": 5,
+      "fp_events_b": 5,
+      "fpr_b": 0.01
+    }
+  ],
+  "null_overall": {
+    "fpr_a": 0.0072,
+    "fp_trials_a": 18,
+    "fpr_b": 0.006,
+    "fp_trials_b": 15
+  },
+  "injection_summary": {
+    "overall_recall_a": 0.6825,
+    "overall_recall_b": 0.6595,
+    "mid_snr_5_8_recall_a": 0.5217391304347826,
+    "mid_snr_5_8_recall_b": 0.4758454106280193,
+    "hi_snr_ge8_recall_a": 0.8877221324717286,
+    "hi_snr_ge8_recall_b": 0.864297253634895,
+    "median_ed_ratio_a": 0.7902274387577438,
+    "median_ed_ratio_b": 0.8064373105333099,
+    "spurious_in_inj_a": 0,
+    "spurious_in_inj_b": 0
+  },
+  "model_c_recovery": {
+    "alpha_true": 2.0,
+    "alpha_med": 1.9548867186714856,
+    "alpha_lo16": 1.920821440763287,
+    "alpha_hi84": 1.9891484518326297,
+    "r34_true": 0.25,
+    "r34_med": 0.29033066192891827,
+    "r34_lo16": 0.25598518963291483,
+    "r34_hi84": 0.32887912883241033,
+    "n_obs_flares": 393,
+    "comp_log10_e50_true": 33.0,
+    "comp_log10_e50_fit": 33.02460237477179
+  }
+}
