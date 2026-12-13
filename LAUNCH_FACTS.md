@@ -2,7 +2,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/hwo-tier1-tess-flares-2026
-- **Zenodo DOI:** *(to be updated upon Zenodo minting)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25166519 (Concept DOI: `10.5281/zenodo.25166518`; Record: https://zenodo.org/records/25166519)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; pipeline implementation, calibration, statistical analysis, and independent blind `CLEAN_ROOM` refereeing (R1 & R2) were performed with AI assistance; all numbers are bitwise-reproduced from public NASA ExEP and MAST TESS 2-minute SPOC data. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R2 **`VERDICT: ACCEPT`** (`11/11` pytest passed; fresh-clone exact bitwise SHA-256 reproducibility verified — see `REFEREE_R2.md`).

@@ -1,5 +1,6 @@
 # HWO Tier-1 TESS Flare-Frequency & Atmospheric-Retention Census (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25166519.svg)](https://doi.org/10.5281/zenodo.25166519)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Pre-registered, bitwise-reproducible census of white-light superflares and flare-driven Earth-Equivalent Insolation (EEI) XUV atmospheric erosion across the official NASA ExEP Habitable Worlds Observatory (HWO) Tier-1 (`DI_STARS_EXEP`, `target_group='A'`) target star sample using public MAST TESS 2-minute SPOC light curves.
@@ -56,6 +57,12 @@ python -m hwo_flares.run_hwo_census
 - [`GRIEF.md`](GRIEF.md) — Adversarial referee audit (61 Cyg AB pixel blend, DY Eri proximity, p Eri AB, TESS sensitivity floor).
 - [`REFEREE_R1.md`](REFEREE_R1.md) & [`REFEREE_R2.md`](REFEREE_R2.md) — Independent blind `CLEAN_ROOM` referee audits (`VERDICT: ACCEPT` in Round 2 at commit `e1470efd911a33daddbcf12cb59ab00d244542c2`).
 - [`LAUNCH_FACTS.md`](LAUNCH_FACTS.md) — Consolidated verified release facts.
+
+## Citation
+
+If you use this code, protocol, or catalog, please cite:
+
+> Pinho, R. (2026). *HWO Tier-1 TESS Flare-Frequency & Atmospheric-Retention Census (2026)* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25166519 (Concept DOI: `10.5281/zenodo.25166518`)
 
 ## Authorship & AI-Assistance Disclosure
 
